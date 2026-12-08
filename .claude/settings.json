@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "firebase": {
+      "source": {
+        "source": "github",
+        "repo": "firebase/firebase-tools"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "firebase@firebase": true
+  }
+}
